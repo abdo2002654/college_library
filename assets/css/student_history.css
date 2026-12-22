@@ -1,0 +1,57 @@
+.student-back-link {
+    margin-bottom: 16px;
+}
+
+.student-profile {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+}
+
+.student-profile > div {
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-control);
+}
+
+.student-profile dt {
+    color: var(--color-muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.student-profile dd {
+    margin: 4px 0 0;
+    overflow-wrap: anywhere;
+}
+
+.student-history-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin-top: 20px;
+}
+
+.student-history-stats p {
+    margin: 0;
+    color: var(--color-muted);
+}
+
+.student-history-stats strong {
+    color: var(--color-text);
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 700px) {
+    .student-profile {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .student-history-stats {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

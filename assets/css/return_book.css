@@ -1,0 +1,25 @@
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    white-space: nowrap;
+}
+
+.current {
+    background: var(--color-primary-soft);
+    color: var(--color-primary-hover);
+}
+
+.overdue {
+    background: var(--color-danger-soft);
+    color: var(--color-danger);
+}
+
+.due-soon {
+    background: var(--color-warning-soft);
+    color: var(--color-warning-text);
+}

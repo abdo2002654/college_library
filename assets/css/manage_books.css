@@ -1,0 +1,7 @@
+.book-dialog {
+    max-width: 600px;
+}
+
+.actions button {
+    white-space: nowrap;
+}

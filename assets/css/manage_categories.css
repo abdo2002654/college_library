@@ -1,0 +1,11 @@
+.action-form {
+    display: inline;
+}
+
+.category-dialog {
+    max-width: 520px;
+}
+
+.edit-category-button {
+    min-width: 72px;
+}

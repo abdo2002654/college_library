@@ -1,0 +1,8 @@
+.student-uid,
+.student-history-link {
+    white-space: nowrap;
+}
+
+.student-uid {
+    font-weight: 700;
+}
